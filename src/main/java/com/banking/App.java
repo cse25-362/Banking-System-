@@ -3,7 +3,6 @@ package com.banking;
 import com.banking.view.LoginView;
 
 import com.banking.controller.LoginController;
-
 import javafx.application.Application;
 
 import javafx.scene.Scene;
@@ -15,6 +14,7 @@ public class App extends Application {
     @Override
 
     public void start(Stage primaryStage) {
+        com.banking.dao.DatabaseManager.initialise();
 
         LoginView loginView = new LoginView();
 
